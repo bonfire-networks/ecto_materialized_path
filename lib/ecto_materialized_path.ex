@@ -84,7 +84,6 @@ defmodule EctoMaterializedPath do
   end
 
   require Ecto.Query
-  require Logger
 
   def parent(schema = %{ __struct__: struct, }, path) do
     parent_id = parent_id(schema, path)
